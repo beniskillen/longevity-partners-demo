@@ -1,0 +1,2127 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Longevity Partners (Fitness, Wellness &amp; Sports) | Sydney</title>
+<meta name="description" content="Longevity Partners (Fitness, Wellness &amp; Sports) helps founders in Australia build enduring companies through strategic planning, operating rhythm and capital connections.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:opsz,wght@9..144,400;9..144,560;9..144,650&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --wimbledon: #09513A;
+  --turf: #0A7152;
+  --sideline: #FFFCEB;
+  --umpire: #000000;
+  --white: #FFFFFF;
+  --text: rgba(0,0,0,0.88);
+  --text-muted: rgba(0,0,0,0.6);
+  --border: rgba(9,81,58,0.14);
+  --border-strong: rgba(9,81,58,0.28);
+  --wash: linear-gradient(165deg, #FFFCEB 0%, #F7F4E4 48%, #EAF3EE 100%);
+  --font-display: 'Anton', sans-serif;
+  --font-body: 'Roboto', sans-serif;
+  --font-stat: 'Fraunces', Georgia, serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --max: 1180px;
+  --hero-progress: 0;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: var(--font-body);
+  color: var(--text);
+  background: var(--sideline);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+.grain {
+  position: relative;
+}
+.grain::after {
+  content: '';
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode: multiply;
+}
+
+/* Nav — Tully Heard–style liquid glass pill */
+.nav-shell {
+  pointer-events: none;
+  position: fixed;
+  inset-inline: 0;
+  top: 16px;
+  z-index: 100;
+  display: flex;
+  justify-content: center;
+  padding: 0 16px;
+}
+.nav {
+  pointer-events: auto;
+  position: relative;
+  width: 100%;
+  max-width: 1024px;
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 20px 12px 18px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255,255,255,0.55);
+  background: rgba(255,255,255,0.28);
+  backdrop-filter: blur(14px) saturate(1.25);
+  -webkit-backdrop-filter: blur(14px) saturate(1.25);
+  box-shadow:
+    0 18px 50px rgba(9,81,58,0.1),
+    inset 0 1px 0 rgba(255,255,255,0.65),
+    inset 0 -1px 0 rgba(9,81,58,0.04);
+  transition: background .3s var(--ease), box-shadow .3s var(--ease), border-color .3s;
+}
+.nav.is-scrolled {
+  background: rgba(255,252,235,0.55);
+  border-color: rgba(9,81,58,0.12);
+  box-shadow:
+    0 16px 40px rgba(9,81,58,0.12),
+    inset 0 1px 0 rgba(255,255,255,0.75);
+}
+.nav-logo {
+  display: flex; align-items: center; flex-shrink: 0;
+  text-decoration: none;
+}
+.nav-logo img { height: 40px; width: auto; }
+.nav-links {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex; align-items: center; justify-content: center; gap: 2px;
+  flex-wrap: nowrap;
+}
+.nav-links a {
+  font-size: 0.7rem; font-weight: 600; letter-spacing: 0.125em;
+  text-transform: uppercase; text-decoration: none;
+  color: rgba(0,0,0,0.72);
+  padding: 8px 12px;
+  border-radius: 9999px;
+  white-space: nowrap;
+  transition: color .25s, background .25s;
+}
+.nav-links a:hover,
+.nav-links a.is-active {
+  color: var(--wimbledon);
+  background: rgba(10,113,82,0.1);
+}
+.nav-links .nav-cta { display: none; }
+.nav-cta {
+  background: var(--wimbledon) !important;
+  color: var(--white) !important;
+  padding: 10px 18px !important;
+  border-radius: 9999px !important;
+  font-size: 0.7rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.1em !important;
+  text-transform: uppercase;
+  text-decoration: none;
+  flex-shrink: 0;
+  box-shadow: 0 8px 20px rgba(9,81,58,0.18);
+  transition: background .25s, transform .25s;
+}
+.nav-cta:hover {
+  background: var(--turf) !important;
+  color: var(--white) !important;
+  transform: translateY(-1px);
+}
+.nav-toggle {
+  display: none; background: rgba(255,255,255,0.45); border: 1px solid rgba(9,81,58,0.12);
+  cursor: pointer; padding: 10px; border-radius: 9999px;
+}
+.nav-toggle span {
+  display: block; width: 18px; height: 2px; background: var(--wimbledon); margin: 4px 0;
+}
+@media (max-width: 960px) {
+  .nav { padding: 10px 14px; }
+  .nav-links {
+    display: none;
+    transform: none;
+  }
+  .nav-links.open {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0; right: 0;
+    padding: 14px;
+    gap: 4px;
+    border-radius: 24px;
+    border: 1px solid rgba(255,255,255,0.55);
+    background: rgba(255,252,235,0.82);
+    backdrop-filter: blur(16px) saturate(1.2);
+    -webkit-backdrop-filter: blur(16px) saturate(1.2);
+    box-shadow: 0 20px 50px rgba(9,81,58,0.12);
+  }
+  .nav-links.open a { padding: 12px 14px; }
+  .nav-links .nav-cta {
+    display: block;
+    text-align: center;
+    margin-top: 6px;
+  }
+  .nav > .nav-cta { display: none; }
+  .nav-toggle { display: block; }
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 15px 30px;
+  font-family: var(--font-body);
+  font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em;
+  text-transform: uppercase; text-decoration: none;
+  border-radius: 1px; border: none; cursor: pointer;
+  transition: background .35s var(--ease), color .35s, border-color .35s, transform .35s var(--ease), box-shadow .35s;
+}
+.btn-primary {
+  background: var(--wimbledon); color: var(--white);
+  box-shadow: 0 10px 28px rgba(9,81,58,0.18);
+}
+.btn-primary:hover { background: var(--turf); transform: translateY(-1px); }
+.btn-outline {
+  background: transparent; color: var(--white);
+  border: 1px solid rgba(255,255,255,0.45);
+}
+.btn-outline:hover { border-color: var(--white); background: rgba(255,255,255,0.06); }
+.btn-dark { background: var(--wimbledon); color: var(--white); }
+.btn-dark:hover { background: var(--turf); }
+.btn svg { width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 1.5; }
+
+/* Hero: Son Daven–inspired sticky scroll stage */
+.hero-stage {
+  position: relative;
+  height: 185vh;
+}
+.hero {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  min-height: 100vh;
+  display: flex; align-items: flex-end;
+  overflow: hidden;
+  padding: 120px clamp(20px, 5vw, 80px) 80px;
+  color: var(--white);
+  z-index: 1;
+  transform-origin: center top;
+  will-change: transform, opacity, filter;
+}
+.hero-media {
+  position: absolute; inset: 0; z-index: 0;
+}
+.hero-media img {
+  width: 100%; height: 100%; object-fit: cover;
+  filter: grayscale(0.15) contrast(1.05);
+  transform: scale(1.08);
+  will-change: transform;
+}
+.hero-wash {
+  position: absolute; inset: 0; z-index: 1;
+  background:
+    linear-gradient(180deg, rgba(9,81,58,0.55) 0%, rgba(9,81,58,0.78) 55%, rgba(9,81,58,0.92) 100%),
+    radial-gradient(ellipse at 70% 20%, rgba(10,113,82,0.35), transparent 55%);
+  transition: opacity .2s linear;
+}
+.hero-radar {
+  position: absolute; z-index: 2;
+  right: clamp(-20px, 2vw, 40px); top: 8%;
+  width: min(520px, 52vw);
+  height: auto;
+  pointer-events: none;
+  opacity: calc(0.34 + var(--hero-progress) * 0.52);
+  transform: scale(calc(0.94 + var(--hero-progress) * 0.08)) rotate(calc(var(--hero-progress) * -6deg));
+  transform-origin: center;
+  transition: opacity .05s linear;
+  filter: drop-shadow(0 0 48px rgba(255,252,235,0.16));
+}
+.hero-radar svg { width: 100%; height: auto; display: block; }
+.hero-radar .radar-ring {
+  fill: none;
+  stroke: rgba(255,252,235, calc(0.22 + var(--hero-progress) * 0.32));
+  stroke-width: 0.75;
+}
+.hero-radar .radar-axis {
+  stroke: rgba(255,252,235, calc(0.12 + var(--hero-progress) * 0.2));
+  stroke-width: 0.55;
+}
+.hero-radar .radar-market {
+  fill: url(#heroRadarCream);
+  fill-opacity: calc(0.18 + var(--hero-progress) * 0.38);
+  stroke: rgba(255,252,235, calc(0.42 + var(--hero-progress) * 0.4));
+  stroke-width: 1.15;
+}
+.hero-radar .radar-focus {
+  fill: url(#heroRadarGreen);
+  fill-opacity: calc(0.14 + var(--hero-progress) * 0.4);
+  stroke: rgba(167,214,190, calc(0.4 + var(--hero-progress) * 0.45));
+  stroke-width: 1.25;
+}
+.hero-radar .radar-dot {
+  fill: rgba(255,252,235, calc(0.35 + var(--hero-progress) * 0.55));
+}
+@media (max-width: 800px) {
+  .hero-radar { width: min(280px, 70vw); right: -8%; top: 6%; opacity: calc(0.14 + var(--hero-progress) * 0.35); }
+}
+.hero-content {
+  position: relative; z-index: 3;
+  max-width: min(920px, 68vw);
+  will-change: transform, opacity;
+}
+.hero-curtain {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  display: grid;
+  grid-template-columns: repeat(24, 1fr);
+  gap: 0;
+  pointer-events: none;
+  mix-blend-mode: soft-light;
+}
+.hero-curtain span {
+  background: linear-gradient(180deg, transparent 0%, rgba(255,252,235,0.15) 35%, rgba(255,252,235,0.82) 100%);
+  transform: scaleY(0);
+  transform-origin: bottom;
+  will-change: transform;
+  border-right: 1px solid rgba(255,252,235,0.08);
+}
+.hero-frame {
+  position: absolute;
+  inset: 18px;
+  z-index: 4;
+  border: 1px solid rgba(255,252,235, calc(0.22 * (1 - var(--hero-progress))));
+  pointer-events: none;
+  opacity: calc(1 - var(--hero-progress));
+}
+.hero-eyebrow {
+  font-size: 0.72rem; font-weight: 500; letter-spacing: 0.22em;
+  text-transform: uppercase; color: rgba(255,255,255,0.7);
+  margin-bottom: 24px;
+}
+.hero h1 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2.35rem, 5.4vw, 4rem);
+  line-height: 1.08;
+  letter-spacing: 0.01em;
+  margin-bottom: 22px;
+  text-transform: none;
+  max-width: min(22ch, 100%);
+}
+.hero-sub {
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
+  font-weight: 300;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.78);
+  max-width: 560px;
+  margin-bottom: 40px;
+}
+.hero-cta-group { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* Sections */
+section { padding: clamp(72px, 10vw, 120px) clamp(20px, 5vw, 80px); }
+.section-eyebrow {
+  font-size: 0.7rem; font-weight: 500; letter-spacing: 0.22em;
+  text-transform: uppercase; color: var(--turf); margin-bottom: 14px;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.9rem, 3.4vw, 2.8rem);
+  color: var(--wimbledon);
+  line-height: 1.15;
+  margin-bottom: 16px;
+  letter-spacing: 0.01em;
+}
+.section-subtitle {
+  font-size: 1rem; font-weight: 300; line-height: 1.7;
+  color: var(--text-muted); max-width: 560px;
+}
+.rule {
+  width: 48px; height: 1px; background: var(--wimbledon); opacity: 0.35; margin: 20px 0 0;
+}
+
+/* Outcomes / proof */
+.outcomes {
+  position: relative;
+  z-index: 3;
+  background: linear-gradient(180deg, transparent 0%, var(--sideline) 18%, var(--white) 100%);
+  border-bottom: 1px solid var(--border);
+  padding: clamp(24px, 4vw, 40px) clamp(20px, 5vw, 80px) clamp(56px, 8vw, 88px);
+  margin-top: -32vh;
+}
+.outcomes-shell {
+  max-width: calc(var(--max) + 48px);
+  margin: 0 auto;
+  background: rgba(255,252,235,0.72);
+  border: 1px solid rgba(9,81,58,0.12);
+  backdrop-filter: blur(18px) saturate(1.15);
+  -webkit-backdrop-filter: blur(18px) saturate(1.15);
+  box-shadow:
+    0 30px 80px rgba(9,81,58,0.1),
+    inset 0 1px 0 rgba(255,255,255,0.65);
+  padding: clamp(36px, 5vw, 56px) clamp(22px, 4vw, 44px);
+  border-radius: 2px;
+}
+.outcomes-inner { max-width: var(--max); margin: 0 auto; }
+.outcomes-top {
+  display: grid;
+  grid-template-columns: 1.1fr 1.4fr;
+  gap: clamp(28px, 5vw, 64px);
+  align-items: end;
+  margin-bottom: clamp(36px, 5vw, 52px);
+}
+@media (max-width: 800px) { .outcomes-top { grid-template-columns: 1fr; } }
+.outcomes-top .section-subtitle { max-width: 420px; }
+.outcomes-note {
+  font-size: 0.78rem; font-weight: 300; color: var(--text-muted);
+  margin-top: 10px; max-width: 420px; line-height: 1.55;
+}
+.outcomes-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 0;
+}
+@media (max-width: 900px) { .outcomes-stats { grid-template-columns: 1fr 1fr; } }
+.outcome-stat {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(26px, 3vw, 34px) 22px 24px;
+  border: 1px solid rgba(9,81,58,0.14);
+  border-radius: 18px;
+  background:
+    linear-gradient(155deg, rgba(255,255,255,0.72) 0%, rgba(255,252,235,0.38) 48%, rgba(234,243,238,0.45) 100%);
+  backdrop-filter: blur(16px) saturate(1.2);
+  -webkit-backdrop-filter: blur(16px) saturate(1.2);
+  box-shadow:
+    0 12px 40px rgba(9,81,58,0.06),
+    inset 0 1px 0 rgba(255,255,255,0.75),
+    inset 0 -1px 0 rgba(9,81,58,0.04);
+  transition: transform .4s var(--ease), box-shadow .4s var(--ease), border-color .4s;
+}
+.outcome-stat::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(circle at 30% 20%, rgba(10,113,82,0.12), transparent 55%);
+  opacity: 0.7; pointer-events: none;
+}
+.outcome-stat:hover {
+  transform: translateY(-3px);
+  border-color: rgba(10,113,82,0.28);
+  box-shadow:
+    0 18px 48px rgba(9,81,58,0.1),
+    0 0 0 1px rgba(10,113,82,0.08),
+    inset 0 1px 0 rgba(255,255,255,0.85);
+}
+.outcome-stat .num {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-stat);
+  font-optical-sizing: auto;
+  font-weight: 560;
+  font-size: clamp(2.8rem, 4.6vw, 4rem);
+  color: var(--wimbledon);
+  line-height: 0.95;
+  margin-bottom: 14px;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+  text-shadow:
+    0 0 0 transparent,
+    0 1px 0 rgba(255,255,255,0.35);
+  transition: text-shadow .45s var(--ease), color .45s;
+}
+.outcome-stat.is-counting .num,
+.outcomes.in-view .outcome-stat .num {
+  text-shadow:
+    0 0 18px rgba(10,113,82,0.35),
+    0 0 42px rgba(10,113,82,0.18),
+    0 1px 0 rgba(255,255,255,0.4);
+  color: #0a5f44;
+}
+.outcome-stat .num .suffix {
+  font-size: 0.55em;
+  margin-left: 0.04em;
+  opacity: 0.85;
+}
+.outcome-stat .label {
+  position: relative; z-index: 1;
+  font-size: 0.82rem; font-weight: 300; line-height: 1.5;
+  color: var(--text-muted);
+  max-width: 14rem;
+}
+.outcomes-results {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+@media (max-width: 900px) { .outcomes-results { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .outcomes-results { grid-template-columns: 1fr; } }
+.outcome-card {
+  border: 1px solid var(--border);
+  background: linear-gradient(180deg, #FFFDF6 0%, var(--sideline) 100%);
+  padding: 22px 20px 24px;
+  position: relative;
+  overflow: hidden;
+  transition: border-color .35s var(--ease), transform .35s var(--ease);
+}
+.outcome-card::before {
+  content: '';
+  position: absolute; left: 0; top: 0; bottom: 0;
+  width: 2px; background: var(--turf); opacity: 0.55;
+}
+.outcome-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+}
+.outcome-card .pill {
+  font-size: 0.62rem; font-weight: 500; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--turf); margin-bottom: 12px;
+}
+.outcome-card h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.2rem;
+  color: var(--wimbledon);
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+.outcome-card p {
+  font-size: 0.84rem; font-weight: 300; line-height: 1.6;
+  color: var(--text-muted);
+}
+.outcome-card .attrib {
+  display: block; margin-top: 14px;
+  font-size: 0.68rem; font-weight: 500; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--wimbledon);
+}
+
+/* Logo strip: scrolling marquee */
+.logos {
+  background: var(--sideline);
+  border-bottom: 1px solid var(--border);
+  padding: 36px 0 44px;
+  overflow: hidden;
+}
+.logos-label {
+  text-align: center;
+  font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 28px;
+  padding: 0 24px;
+}
+.logos-viewport {
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+.logos-track {
+  display: flex;
+  width: max-content;
+  align-items: center;
+  gap: 0;
+  animation: logoMarquee 42s linear infinite;
+}
+.logos-viewport:hover .logos-track { animation-play-state: paused; }
+@keyframes logoMarquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.logos-group {
+  display: flex;
+  align-items: center;
+  gap: clamp(40px, 5vw, 72px);
+  padding-right: clamp(40px, 5vw, 72px);
+  flex-shrink: 0;
+}
+.logo-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 56px;
+  min-width: 120px;
+  flex-shrink: 0;
+}
+.logo-item img {
+  height: 36px;
+  width: auto;
+  max-width: 160px;
+  object-fit: contain;
+  filter: grayscale(1) contrast(1.15);
+  opacity: 0.85;
+}
+.logo-item img.tall { height: 44px; max-width: 120px; }
+.logo-item img.wide { height: 32px; max-width: 170px; }
+.logo-item img.invert {
+  filter: invert(1) grayscale(1) contrast(1.05);
+  opacity: 0.9;
+}
+@media (prefers-reduced-motion: reduce) {
+  .logos-track { animation: none; flex-wrap: wrap; width: 100%; justify-content: center; }
+  .logos-group:last-child { display: none; }
+  .logos-viewport { mask-image: none; -webkit-mask-image: none; padding: 0 24px; }
+}
+
+/* Testimonials */
+.testimonials { background: var(--sideline); }
+.testimonials-header { max-width: 640px; margin-bottom: 48px; }
+.quote-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  max-width: 1100px;
+}
+@media (max-width: 800px) { .quote-grid { grid-template-columns: 1fr; } }
+.quote-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  padding: 36px 32px;
+  position: relative;
+}
+.quote-card .mono-mark {
+  position: absolute; top: 24px; right: 24px;
+  width: 28px; height: 28px; opacity: 0.18;
+}
+.quote-text {
+  font-size: 0.98rem; font-weight: 300; line-height: 1.7;
+  color: var(--text); margin-bottom: 28px;
+}
+.quote-meta { display: flex; flex-direction: column; gap: 4px; }
+.quote-company {
+  font-size: 0.72rem; font-weight: 500; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--wimbledon);
+}
+.quote-person { font-size: 0.88rem; color: var(--text-muted); font-weight: 400; }
+.quote-top {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; margin-bottom: 20px;
+}
+.quote-logo {
+  height: 22px; width: auto; max-width: 110px; object-fit: contain;
+  filter: grayscale(1); opacity: 0.75;
+}
+.quote-logo.invert { filter: invert(1) grayscale(1); opacity: 0.85; }
+.quote-avatar {
+  width: 48px; height: 48px; border-radius: 50%; object-fit: cover;
+  border: 1px solid var(--border); background: var(--sideline); flex-shrink: 0;
+}
+.quote-foot {
+  display: flex; align-items: center; gap: 14px; margin-top: 24px;
+}
+.quote-cta {
+  display: inline-flex; align-items: center; gap: 8px;
+  margin-top: 18px;
+  font-size: 0.7rem; font-weight: 500; letter-spacing: 0.1em;
+  text-transform: uppercase; text-decoration: none; color: var(--wimbledon);
+  border-bottom: 1px solid rgba(9,81,58,0.25); padding-bottom: 2px;
+  transition: color .25s, border-color .25s;
+}
+.quote-cta:hover { color: var(--turf); border-color: var(--turf); }
+.quote-cta svg { width: 12px; height: 12px; }
+.quote-pill {
+  display: inline-block;
+  font-size: 0.65rem; font-weight: 500; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--turf);
+  border: 1px solid rgba(10,113,82,0.25);
+  padding: 4px 10px; margin-bottom: 14px;
+}
+.quote-more {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 20px;
+  max-width: none;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: clamp(20px, 5vw, 80px);
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(9,81,58,0.28) transparent;
+  padding-bottom: 10px;
+  margin-inline: calc(-1 * clamp(20px, 5vw, 80px));
+  padding-inline: clamp(20px, 5vw, 80px);
+}
+.quote-more::-webkit-scrollbar { height: 4px; }
+.quote-more::-webkit-scrollbar-thumb {
+  background: rgba(9,81,58,0.28);
+  border-radius: 9999px;
+}
+.quote-mini {
+  flex: 0 0 min(300px, 78vw);
+  width: min(300px, 78vw);
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+  scroll-snap-align: start;
+}
+.quote-mini p {
+  font-size: 0.9rem; font-weight: 300; line-height: 1.65;
+  color: var(--text-muted); margin-bottom: 14px;
+}
+.quote-mini .quote-foot { margin-top: 12px; }
+.quote-mini .quote-avatar { width: 40px; height: 40px; }
+
+/* Case studies */
+.cases { background: var(--white); }
+.cases-header { max-width: 640px; margin-bottom: 48px; }
+.cases-note {
+  font-size: 0.82rem; font-weight: 300; color: var(--text-muted);
+  max-width: 640px; margin-top: 12px; line-height: 1.6;
+}
+.work-index {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  max-width: 1100px;
+}
+@media (max-width: 800px) { .work-index { grid-template-columns: 1fr; } }
+.work-card {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  border: 1px solid var(--border);
+  background: var(--sideline);
+  text-decoration: none;
+  overflow: hidden;
+  transition: transform .35s var(--ease), border-color .35s;
+}
+.work-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-strong);
+}
+.work-card-aside {
+  background: var(--wimbledon);
+  padding: 22px 18px;
+  display: flex; flex-direction: column; gap: 16px; justify-content: space-between;
+}
+.work-card-aside img {
+  height: 26px; width: auto; max-width: 110px; object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+.work-card-aside .pill {
+  font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase;
+  color: rgba(255,252,235,0.75); font-weight: 500;
+}
+.work-card-body { padding: 24px 22px; }
+.work-card-body h3 {
+  font-family: var(--font-display); font-weight: 400;
+  font-size: 1.35rem; color: var(--wimbledon); margin-bottom: 8px; line-height: 1.2;
+}
+.work-card-body p {
+  font-size: 0.88rem; font-weight: 300; color: var(--text-muted); line-height: 1.6; margin-bottom: 16px;
+}
+.work-card-body .quote-cta { margin-top: 0; }
+@media (max-width: 560px) { .work-card { grid-template-columns: 1fr; } }
+.case-list { display: none; }
+.case-card {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 0;
+  border: 1px solid var(--border);
+  background: var(--sideline);
+  overflow: hidden;
+}
+@media (max-width: 800px) { .case-card { grid-template-columns: 1fr; } }
+.case-aside {
+  background: var(--wimbledon);
+  color: var(--white);
+  padding: 28px 24px;
+  display: flex; flex-direction: column; gap: 16px;
+}
+.case-aside img.case-logo {
+  height: 28px; width: auto; max-width: 140px; object-fit: contain;
+  filter: brightness(0) invert(1); opacity: 0.95;
+}
+.case-aside img.case-logo.no-invert { filter: none; }
+.case-aside .case-person {
+  display: flex; align-items: center; gap: 12px; margin-top: auto;
+}
+.case-aside .case-person img {
+  width: 44px; height: 44px; border-radius: 50%; object-fit: cover;
+  border: 1px solid rgba(255,255,255,0.25);
+}
+.case-aside .case-person span {
+  font-size: 0.78rem; font-weight: 300; line-height: 1.4; color: rgba(255,255,255,0.8);
+}
+.case-aside .case-person strong {
+  display: block; font-weight: 500; color: var(--white); font-size: 0.82rem;
+}
+.case-body { padding: 32px 36px; }
+.case-body h3 {
+  font-family: var(--font-display); font-weight: 400;
+  font-size: 1.45rem; color: var(--wimbledon); margin-bottom: 8px;
+}
+.case-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.case-tag {
+  font-size: 0.65rem; letter-spacing: 0.1em; text-transform: uppercase;
+  font-weight: 500; color: var(--turf);
+  border: 1px solid rgba(10,113,82,0.22); padding: 4px 10px;
+}
+.case-cols {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+}
+@media (max-width: 800px) { .case-cols { grid-template-columns: 1fr; } }
+.case-cols h4 {
+  font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--wimbledon); font-weight: 500; margin-bottom: 8px;
+}
+.case-cols p {
+  font-size: 0.88rem; font-weight: 300; line-height: 1.65; color: var(--text-muted);
+}
+
+/* Journey */
+.journey { background: var(--sideline); }
+.journey-header { max-width: 640px; margin-bottom: 48px; }
+.journey-steps {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px;
+  background: var(--border); border: 1px solid var(--border);
+  max-width: 1100px; margin-bottom: 40px;
+  position: relative;
+}
+@media (max-width: 900px) { .journey-steps { grid-template-columns: 1fr; } }
+.journey-step {
+  background: var(--white); padding: 28px 24px;
+}
+.journey-step .num {
+  font-family: var(--font-display); font-size: 1.4rem; color: var(--wimbledon);
+  margin-bottom: 10px;
+}
+.journey-step h3 {
+  font-size: 0.95rem; font-weight: 500; color: var(--umpire); margin-bottom: 8px;
+}
+.journey-step p {
+  font-size: 0.86rem; font-weight: 300; line-height: 1.65; color: var(--text-muted);
+}
+.journey-cta-row {
+  display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+  max-width: 1100px;
+}
+.journey-cta-row p {
+  font-size: 0.9rem; font-weight: 300; color: var(--text-muted); max-width: 420px;
+}
+
+/* How we help */
+.help { background: var(--white); }
+.help-header { max-width: 640px; margin-bottom: 56px; }
+.help-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  max-width: var(--max);
+}
+@media (max-width: 900px) { .help-grid { grid-template-columns: 1fr; } }
+.help-card {
+  background: var(--sideline);
+  border: 1px solid var(--border);
+  padding: clamp(36px, 4vw, 52px) clamp(28px, 3vw, 40px);
+  position: relative;
+  overflow: hidden;
+  min-height: 340px;
+  display: flex; flex-direction: column;
+  transition: border-color .35s var(--ease), transform .35s var(--ease), background .35s;
+}
+.help-card:hover {
+  background: #fffdf6;
+  border-color: var(--border-strong);
+  transform: translateY(-3px);
+}
+.help-card .help-watermark {
+  position: absolute; right: 18px; top: 8px;
+  font-family: var(--font-display);
+  font-size: 5.5rem; line-height: 1;
+  color: var(--wimbledon); opacity: 0.06;
+  pointer-events: none;
+}
+.help-icon {
+  width: 44px; height: 44px; margin-bottom: 28px;
+  color: var(--wimbledon);
+}
+.help-icon svg { width: 100%; height: 100%; stroke: currentColor; fill: none; stroke-width: 1.25; }
+.help-num {
+  font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--turf); margin-bottom: 12px; font-weight: 500;
+}
+.help-card h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.55rem, 2vw, 1.85rem);
+  color: var(--wimbledon);
+  margin-bottom: 14px;
+  letter-spacing: 0.01em;
+}
+.help-card p {
+  font-size: 0.94rem; font-weight: 300; line-height: 1.7;
+  color: var(--text-muted); margin-bottom: 28px;
+  flex: 1;
+}
+.help-card .text-link {
+  font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em;
+  text-transform: uppercase; text-decoration: none; color: var(--wimbledon);
+  display: inline-flex; align-items: center; gap: 8px;
+  margin-top: auto;
+}
+.help-card .text-link:hover { color: var(--turf); }
+
+/* About */
+.about {
+  background: var(--wash);
+  position: relative;
+  overflow: hidden;
+}
+.about::before {
+  content: '';
+  position: absolute;
+  width: min(520px, 55vw); height: min(520px, 55vw);
+  right: -8%; top: 10%;
+  border: 1px solid rgba(9,81,58,0.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(260px, 380px) minmax(0, 1fr);
+  gap: clamp(36px, 6vw, 72px);
+  align-items: center;
+  max-width: var(--max);
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+@media (max-width: 800px) {
+  .about-grid { grid-template-columns: 1fr; max-width: 520px; }
+}
+.about-photo-wrap {
+  position: relative;
+  max-width: 380px;
+  width: 100%;
+}
+.about-photo-wrap::before {
+  content: '';
+  position: absolute;
+  inset: 18px -14px -14px 18px;
+  border: 1px solid var(--border-strong);
+  z-index: 0;
+}
+.about-photo {
+  position: relative;
+  z-index: 1;
+  border: 1px solid var(--border);
+  background: var(--white);
+  aspect-ratio: 4/5;
+  max-height: 520px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(9,81,58,0.1);
+}
+.about-photo img {
+  width: 100%; height: 100%; object-fit: cover; object-position: center top;
+  filter: grayscale(0.12) contrast(1.04);
+}
+.about-photo .frame-line {
+  position: absolute; inset: 14px;
+  border: 1px solid rgba(255,252,235,0.4);
+  pointer-events: none;
+}
+.about-copy .section-title {
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  margin-bottom: 8px;
+}
+.about-copy .section-subtitle { margin-bottom: 18px; }
+.about-bio {
+  font-size: 1rem; font-weight: 300; line-height: 1.8;
+  color: var(--text-muted); max-width: 540px;
+  margin-bottom: 28px;
+}
+.about-creds {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 20px;
+  max-width: 520px;
+  margin-bottom: 32px;
+}
+@media (max-width: 560px) { .about-creds { grid-template-columns: 1fr; } }
+.about-creds li {
+  font-size: 0.84rem; font-weight: 400; color: var(--wimbledon);
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,0.55);
+  line-height: 1.4;
+}
+.about-creds li span {
+  display: block;
+  font-size: 0.68rem; font-weight: 500; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--turf); margin-bottom: 4px;
+}
+
+/* Sectors */
+.sectors { background: var(--white); }
+.sectors-header { max-width: 600px; margin-bottom: 48px; }
+.sectors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1100px;
+}
+@media (max-width: 800px) { .sectors-grid { grid-template-columns: 1fr; } }
+.sector-card {
+  border: 1px solid var(--border);
+  background: var(--sideline);
+  overflow: hidden;
+  transition: transform .35s var(--ease), border-color .35s;
+}
+.sector-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-strong);
+}
+.sector-card img {
+  width: 100%; height: 220px; object-fit: cover;
+  filter: grayscale(0.2) contrast(1.06);
+  transition: filter .4s var(--ease);
+}
+.sector-card:hover img { filter: grayscale(0.05) contrast(1.08); }
+.sector-body { padding: 26px 24px 30px; }
+.sector-body h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.35rem;
+  color: var(--wimbledon);
+  margin-bottom: 10px;
+}
+.sector-body ul {
+  list-style: none;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.sector-body li {
+  font-size: 0.86rem; font-weight: 300; color: var(--text-muted);
+  padding-left: 14px; position: relative;
+}
+.sector-body li::before {
+  content: '';
+  position: absolute; left: 0; top: 0.55em;
+  width: 6px; height: 1px; background: var(--turf);
+}
+
+/* Insights / newsletter radar */
+.insights {
+  background: var(--sideline);
+  overflow: hidden;
+}
+.insights-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(36px, 6vw, 72px);
+  align-items: center;
+  max-width: var(--max);
+  margin: 0 auto;
+}
+@media (max-width: 960px) {
+  .insights-layout { grid-template-columns: 1fr; }
+}
+.insights-copy { max-width: 520px; }
+.insights-copy .section-subtitle { margin-bottom: 18px; }
+.insights-lede {
+  font-size: 1rem; font-weight: 300; line-height: 1.75;
+  color: var(--text-muted); margin-bottom: 22px;
+}
+.insights-points {
+  list-style: none;
+  display: flex; flex-direction: column; gap: 12px;
+  margin-bottom: 28px;
+}
+.insights-points li {
+  font-size: 0.9rem; font-weight: 300; line-height: 1.55;
+  color: var(--text);
+  padding-left: 18px; position: relative;
+}
+.insights-points li::before {
+  content: '';
+  position: absolute; left: 0; top: 0.55em;
+  width: 8px; height: 1px; background: var(--turf);
+}
+.insights-legend {
+  display: flex; flex-wrap: wrap; gap: 18px 28px;
+  margin-bottom: 28px;
+}
+.insights-legend span {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 0.72rem; font-weight: 500; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--wimbledon);
+}
+.insights-legend i {
+  width: 14px; height: 14px; border-radius: 50%;
+  display: inline-block; border: 1.5px solid;
+}
+.insights-legend .leg-market i {
+  background: rgba(255,252,235,0.85);
+  border-color: rgba(9,81,58,0.35);
+  box-shadow: inset 0 0 0 3px rgba(255,252,235,0.9);
+}
+.insights-legend .leg-focus i {
+  background: rgba(10,113,82,0.28);
+  border-color: var(--turf);
+}
+.insights-form {
+  display: flex; flex-wrap: wrap; gap: 10px;
+  align-items: stretch;
+}
+.insights-form input[type="email"] {
+  flex: 1 1 220px;
+  min-width: 0;
+  border: 1px solid var(--border-strong);
+  background: var(--white);
+  color: var(--text);
+  padding: 14px 16px;
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  outline: none;
+}
+.insights-form input[type="email"]:focus {
+  border-color: var(--turf);
+  box-shadow: 0 0 0 3px rgba(10,113,82,0.12);
+}
+.insights-form .btn { border: none; cursor: pointer; }
+.insights-note {
+  margin-top: 14px;
+  font-size: 0.78rem; font-weight: 300; color: var(--text-muted); line-height: 1.5;
+}
+.insights-visual {
+  position: relative;
+  background:
+    radial-gradient(ellipse at 50% 45%, rgba(255,255,255,0.92) 0%, rgba(255,252,235,0.55) 48%, transparent 72%),
+    linear-gradient(165deg, rgba(255,255,255,0.7), rgba(234,243,238,0.45));
+  border: 1px solid rgba(9,81,58,0.1);
+  border-radius: 28px;
+  padding: clamp(16px, 3vw, 28px);
+  box-shadow: 0 24px 60px rgba(9,81,58,0.08);
+}
+.insights-visual::before {
+  content: '';
+  position: absolute; inset: 12px;
+  border-radius: 22px;
+  border: 1px solid rgba(9,81,58,0.06);
+  pointer-events: none;
+}
+.radar-frame { position: relative; width: 100%; aspect-ratio: 1; max-width: 560px; margin: 0 auto; }
+.radar-frame svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.radar-frame .radar-ring {
+  fill: none;
+  stroke: rgba(9,81,58,0.12);
+  stroke-width: 0.8;
+}
+.radar-frame .radar-axis {
+  stroke: rgba(9,81,58,0.1);
+  stroke-width: 0.7;
+}
+.radar-frame .radar-market {
+  fill: url(#insightsRadarCream);
+  stroke: rgba(9,81,58,0.45);
+  stroke-width: 1.4;
+  fill-opacity: 0.72;
+}
+.radar-frame .radar-focus {
+  fill: url(#insightsRadarGreen);
+  stroke: var(--turf);
+  stroke-width: 1.6;
+  fill-opacity: 0.55;
+}
+.radar-frame .radar-dot-market { fill: var(--sideline); stroke: var(--wimbledon); stroke-width: 1.2; }
+.radar-frame .radar-dot-focus { fill: var(--turf); stroke: var(--white); stroke-width: 1; }
+.radar-frame .radar-label {
+  fill: var(--wimbledon);
+  font-family: var(--font-body);
+  font-size: 9.5px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.radar-frame .radar-scale {
+  fill: rgba(9,81,58,0.35);
+  font-family: var(--font-body);
+  font-size: 8px;
+  font-weight: 400;
+}
+.insights-caption {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 0.78rem; font-weight: 300; line-height: 1.55;
+  color: var(--text-muted); max-width: 420px; margin-inline: auto;
+}
+.insights-source {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 0.68rem; letter-spacing: 0.06em; text-transform: uppercase;
+  color: rgba(9,81,58,0.45);
+}
+
+/* Contact */
+.contact {
+  background: var(--wimbledon);
+  color: var(--white);
+  text-align: center;
+}
+.contact .section-eyebrow { color: rgba(255,255,255,0.55); }
+.contact .section-title { color: var(--white); }
+.contact .section-subtitle {
+  color: rgba(255,255,255,0.65);
+  margin: 0 auto 36px;
+}
+.contact-note {
+  font-size: 0.82rem; font-weight: 300;
+  color: rgba(255,255,255,0.5);
+  margin-top: 20px;
+}
+.contact .btn-primary {
+  background: var(--white);
+  color: var(--wimbledon);
+}
+.contact .btn-primary:hover { background: var(--sideline); }
+
+/* Footer */
+.footer {
+  background: var(--wimbledon);
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding: 28px clamp(20px, 5vw, 80px);
+  display: flex; flex-wrap: wrap; gap: 16px;
+  align-items: center; justify-content: space-between;
+}
+.footer-copy { font-size: 0.72rem; color: rgba(255,255,255,0.4); font-weight: 300; }
+.footer-links { display: flex; gap: 24px; }
+.footer-links a {
+  font-size: 0.72rem; color: rgba(255,255,255,0.45);
+  text-decoration: none; transition: color .25s;
+}
+.footer-links a:hover { color: var(--white); }
+
+/* Reveal + scroll journey */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.85s var(--ease),
+    transform 0.85s var(--ease);
+  transition-delay: var(--d, 0ms);
+  will-change: opacity, transform;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-left {
+  transform: translateX(-28px);
+}
+.reveal-left.visible { transform: translateX(0); }
+.reveal-right {
+  transform: translateX(28px);
+}
+.reveal-right.visible { transform: translateX(0); }
+.reveal-scale {
+  transform: translateY(16px) scale(0.97);
+}
+.reveal-scale.visible { transform: translateY(0) scale(1); }
+
+.stagger > .reveal:nth-child(1) { --d: 0ms; }
+.stagger > .reveal:nth-child(2) { --d: 90ms; }
+.stagger > .reveal:nth-child(3) { --d: 180ms; }
+.stagger > .reveal:nth-child(4) { --d: 270ms; }
+.stagger > .reveal:nth-child(5) { --d: 360ms; }
+.stagger > .reveal:nth-child(6) { --d: 450ms; }
+
+.hero-content > * {
+  opacity: 0;
+  transform: translateY(18px);
+  animation: heroIn 1s var(--ease) forwards;
+}
+.hero-content > *:nth-child(1) { animation-delay: 0.15s; }
+.hero-content > *:nth-child(2) { animation-delay: 0.32s; }
+.hero-content > *:nth-child(3) { animation-delay: 0.48s; }
+.hero-content > *:nth-child(4) { animation-delay: 0.62s; }
+@keyframes heroIn {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.outcome-stat .num {
+  display: inline-block;
+  transition: transform 0.6s var(--ease);
+}
+.outcomes.in-view .outcome-stat .num {
+  animation: numPulse 0.7s var(--ease) both;
+}
+.outcomes.in-view .outcome-stat:nth-child(1) .num { animation-delay: 0.05s; }
+.outcomes.in-view .outcome-stat:nth-child(2) .num { animation-delay: 0.15s; }
+.outcomes.in-view .outcome-stat:nth-child(3) .num { animation-delay: 0.25s; }
+.outcomes.in-view .outcome-stat:nth-child(4) .num { animation-delay: 0.35s; }
+@keyframes numPulse {
+  0% { transform: translateY(10px); opacity: 0.35; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+.journey-steps::before {
+  content: '';
+  position: absolute;
+  left: 0; right: 0; top: 0;
+  height: 2px;
+  background: rgba(9,81,58,0.08);
+  z-index: 1;
+}
+.journey-progress {
+  position: absolute;
+  left: 0; top: 0;
+  height: 2px;
+  width: 0;
+  background: linear-gradient(90deg, var(--wimbledon), var(--turf));
+  z-index: 2;
+  transition: width 0.8s var(--ease);
+  pointer-events: none;
+}
+@media (max-width: 900px) {
+  .journey-steps::before,
+  .journey-progress { display: none; }
+}
+.journey-step {
+  position: relative;
+  z-index: 3;
+  transition: background 0.45s var(--ease), box-shadow 0.45s var(--ease);
+}
+.journey-step.is-active {
+  background: #fffdf6;
+  box-shadow: inset 0 0 0 1px rgba(10,113,82,0.18);
+}
+.journey-step.is-active .num { color: var(--turf); }
+
+.help-card,
+.outcome-card,
+.quote-card,
+.case-card,
+.sector-card {
+  transition:
+    border-color .4s var(--ease),
+    transform .4s var(--ease),
+    background .4s var(--ease),
+    box-shadow .4s var(--ease);
+}
+.section-inview .help-card.visible,
+.section-inview .outcome-card.visible,
+.section-inview .quote-card.visible {
+  box-shadow: 0 18px 40px rgba(9,81,58,0.05);
+}
+
+.scroll-cue {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  bottom: 28px;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255,255,255,0.55);
+  font-size: 0.62rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  pointer-events: none;
+  animation: cueFade 1.2s var(--ease) 1.2s both;
+}
+.scroll-cue span {
+  width: 1px;
+  height: 42px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.55), transparent);
+  animation: cueDrop 2s ease-in-out infinite;
+}
+@keyframes cueFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes cueDrop {
+  0%, 100% { transform: scaleY(0.55); opacity: 0.4; transform-origin: top; }
+  50% { transform: scaleY(1); opacity: 1; transform-origin: top; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal, .hero-content > * {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+  }
+  .scroll-cue { display: none; }
+  .hero-stage { height: auto; }
+  .hero {
+    position: relative;
+    transform: none !important;
+    filter: none !important;
+  }
+  .hero-curtain { display: none; }
+  .outcomes { margin-top: 0; }
+}
+</style>
+</head>
+<body>
+
+<header class="nav-shell">
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav-logo" aria-label="Longevity Partners home">
+      <img src="assets/from-matt-email/logos/Online%20-%20RGB/SVG/LP_Primary_Full_Green.svg" alt="Longevity Partners">
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#home" class="is-active">Home</a>
+      <a href="#about">About</a>
+      <a href="#help">How we help</a>
+      <a href="case-studies/index.html">Work</a>
+      <a href="#newsletter">Newsletter</a>
+      <a href="#clients">Clients</a>
+      <a href="#contact" class="nav-cta">Request a Call</a>
+    </div>
+    <a href="#contact" class="nav-cta">Request a Call</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<div class="hero-stage" id="heroStage">
+  <section class="hero grain" id="home">
+    <div class="hero-media">
+      <img src="assets/case-study-photos/revl.jpg" alt="REVL Training studio">
+    </div>
+    <div class="hero-wash"></div>
+    <div class="hero-frame" aria-hidden="true"></div>
+    <div class="hero-radar" id="heroRadar" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Longevity Partners · Fitness, Wellness &amp; Sports · Sydney</p>
+      <h1>Building enduring companies in fitness, wellness and sport.</h1>
+      <p class="hero-sub">Strategic advice, operational cadence and capital for founders who want clarity, rhythm and the right introductions, without the noise of a large firm.</p>
+      <div class="hero-cta-group">
+        <a href="#contact" class="btn btn-primary">Request a Call <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="#newsletter" class="btn btn-outline">Newsletter Sign Up</a>
+      </div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true">Scroll<span></span></div>
+    <div class="hero-curtain" id="heroCurtain" aria-hidden="true"></div>
+  </section>
+</div>
+
+<section class="outcomes grain" id="outcomes" aria-label="Outcomes">
+  <div class="outcomes-shell">
+    <div class="outcomes-inner">
+      <div class="outcomes-top reveal">
+        <div>
+          <p class="section-eyebrow">Outcomes</p>
+          <h2 class="section-title">Proof you can take to the first call</h2>
+          <div class="rule"></div>
+        </div>
+        <div>
+          <p class="section-subtitle">Countable proof drawn from Matt’s bio and approved founder testimonials. Full stories live in the case studies.</p>
+        </div>
+      </div>
+
+      <div class="outcomes-stats stagger">
+        <div class="outcome-stat reveal reveal-scale">
+          <div class="num" data-count="9" data-suffix="">0</div>
+          <div class="label">Founder testimonials approved for the site</div>
+        </div>
+        <div class="outcome-stat reveal reveal-scale">
+          <div class="num" data-count="10" data-suffix="+">0</div>
+          <div class="label">Years at Macquarie in principal investing</div>
+        </div>
+        <div class="outcome-stat reveal reveal-scale">
+          <div class="num" data-count="2" data-suffix="">0</div>
+          <div class="label">CFO seats at Aje and R.M. Williams</div>
+        </div>
+        <div class="outcome-stat reveal reveal-scale">
+          <div class="num" data-count="3" data-suffix="">0</div>
+          <div class="label">Clear entry points into the work</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="logos" id="clients" aria-label="Clients">
+  <p class="logos-label">Selected companies we have partnered with</p>
+  <div class="logos-viewport">
+    <div class="logos-track">
+      <div class="logos-group">
+        <div class="logo-item"><img class="wide" src="assets/client-logos/rec-gen.png" alt="REC GEN"></div>
+        <div class="logo-item"><img class="wide invert" src="assets/client-logos/future-golf.png" alt="Future Golf"></div>
+        <div class="logo-item"><img class="tall" src="assets/client-logos/revl-mark.png" alt="REVL"></div>
+        <div class="logo-item"><img class="wide" src="assets/client-logos/aventuur.svg" alt="Aventuur"></div>
+        <div class="logo-item"><img class="tall" src="assets/client-logos/stacked-farm.png" alt="Stacked Farm"></div>
+        <div class="logo-item"><img class="wide" src="assets/client-logos/daily-skincare.png" alt="Daily Skincare"></div>
+        <div class="logo-item"><img class="tall invert" src="assets/client-logos/movrs.png" alt="MOVRS"></div>
+        <div class="logo-item"><img class="wide invert" src="assets/client-logos/talk-all-sport.png" alt="Talk All Sport"></div>
+      </div>
+      <div class="logos-group" aria-hidden="true">
+        <div class="logo-item"><img class="wide" src="assets/client-logos/rec-gen.png" alt=""></div>
+        <div class="logo-item"><img class="wide invert" src="assets/client-logos/future-golf.png" alt=""></div>
+        <div class="logo-item"><img class="tall" src="assets/client-logos/revl-mark.png" alt=""></div>
+        <div class="logo-item"><img class="wide" src="assets/client-logos/aventuur.svg" alt=""></div>
+        <div class="logo-item"><img class="tall" src="assets/client-logos/stacked-farm.png" alt=""></div>
+        <div class="logo-item"><img class="wide" src="assets/client-logos/daily-skincare.png" alt=""></div>
+        <div class="logo-item"><img class="tall invert" src="assets/client-logos/movrs.png" alt=""></div>
+        <div class="logo-item"><img class="wide invert" src="assets/client-logos/talk-all-sport.png" alt=""></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials grain" id="testimonials">
+  <div class="testimonials-header reveal">
+    <p class="section-eyebrow">Testimonials</p>
+    <h2 class="section-title">What founders say</h2>
+    <p class="section-subtitle">Direct feedback from companies that have worked with Longevity Partners.</p>
+    <div class="rule"></div>
+  </div>
+  <div class="quote-grid stagger">
+    <article class="quote-card reveal reveal-scale">
+      <div class="quote-top">
+        <img class="quote-logo" src="assets/client-logos/rec-gen.png" alt="REC GEN">
+        <span class="quote-pill">Strategic Planning</span>
+      </div>
+      <p class="quote-text">Longevity Partners were incredible for us in terms of clarifying our future strategic roadmap as a brand. Leveraging their extensive experience coupled with deep research on the industry, we were able to map out a plan which was both ambitious and made sense. This vision gave us the path to significant growth.</p>
+      <div class="quote-foot">
+        <img class="quote-avatar" src="assets/headshots/leith-testoni.svg" alt="">
+        <div class="quote-meta">
+          <span class="quote-company">REC GEN</span>
+          <span class="quote-person">Leith Testoni, Co-Founder</span>
+        </div>
+      </div>
+      <a class="quote-cta" href="case-studies/rec-gen.html">View full case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </article>
+    <article class="quote-card reveal">
+      <div class="quote-top">
+        <img class="quote-logo invert" src="assets/client-logos/future-golf.png" alt="Future Golf">
+        <span class="quote-pill">Operating Rhythm</span>
+      </div>
+      <p class="quote-text">Working with Longevity Partners, and in particular Matt, was a major unlock for us as a company. He has incredible financial acumen, a strategic mind and an incredible network which has enabled us to rhythmically deliver our monthly and annual targets, pursue US growth expansion and also conduct our first capital raise.</p>
+      <div class="quote-foot">
+        <img class="quote-avatar" src="assets/headshots/ali-terai.jpg" alt="">
+        <div class="quote-meta">
+          <span class="quote-company">Future Golf</span>
+          <span class="quote-person">Ali Terai, Founder</span>
+        </div>
+      </div>
+      <a class="quote-cta" href="case-studies/future-golf.html">View full case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </article>
+    <article class="quote-card reveal">
+      <div class="quote-top">
+        <img class="quote-logo" src="assets/client-logos/revl-mark.png" alt="REVL">
+        <span class="quote-pill">Capital Connections</span>
+      </div>
+      <p class="quote-text">Longevity Partners were transformational for our business. First and foremost, Matt gets our product and he loves fitness. He was able to steer us through a game changing journey as we navigated managing fast growth and bringing on the right capital partner for our next phase.</p>
+      <div class="quote-foot">
+        <img class="quote-avatar" src="assets/headshots/ben-woolford.svg" alt="">
+        <div class="quote-meta">
+          <span class="quote-company">REVL</span>
+          <span class="quote-person">Ben Woolford, Co-Founder</span>
+        </div>
+      </div>
+      <a class="quote-cta" href="case-studies/revl.html">View full case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </article>
+    <article class="quote-card reveal">
+      <div class="quote-top">
+        <img class="quote-logo" src="assets/client-logos/aventuur.svg" alt="Aventuur">
+        <span class="quote-pill">Operating Rhythm</span>
+      </div>
+      <p class="quote-text">We engaged Longevity Partners to lay out the plan for scaling our Finance Operations and Systems as we build into becoming a leading surf park operator globally. Matt’s curiosity and approach meant he was able to understand our business and needs quickly to architect the right solution.</p>
+      <div class="quote-foot">
+        <img class="quote-avatar" src="assets/headshots/richard-duff.jpg" alt="">
+        <div class="quote-meta">
+          <span class="quote-company">Aventuur</span>
+          <span class="quote-person">Richard Duff, Co-Founder</span>
+        </div>
+      </div>
+      <a class="quote-cta" href="case-studies/aventuur.html">View full case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </article>
+  </div>
+  <div class="quote-more reveal">
+    <div class="quote-mini">
+      <div class="quote-top">
+        <img class="quote-logo" src="assets/client-logos/stacked-farm.png" alt="Stacked Farm">
+        <span class="quote-pill">Capital Connections</span>
+      </div>
+      <p>Matt came into the business, understood the key drivers and what was needed for an interim period, then leveraged his network to land our full time CFO.</p>
+      <div class="quote-foot">
+        <img class="quote-avatar" src="assets/headshots/sam-canavan.png" alt="">
+        <div class="quote-meta"><span class="quote-company">Stacked Farm</span><span class="quote-person">Sam Canavan, COO</span></div>
+      </div>
+      <a class="quote-cta" href="case-studies/stacked-farm.html">View full case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="quote-mini">
+      <div class="quote-top">
+        <img class="quote-logo" src="assets/client-logos/daily-skincare.png" alt="Daily Skincare">
+        <span class="quote-pill">Strategic Planning</span>
+      </div>
+      <p>An incredible sounding board, firstly in clarifying our growth plan and over time in key insights and introductions. We would recommend him to anyone looking to grow with confidence.</p>
+      <div class="quote-foot">
+        <img class="quote-avatar" src="assets/headshots/sophia-mantell.jpg" alt="">
+        <div class="quote-meta"><span class="quote-company">Daily Skincare</span><span class="quote-person">Sophia Mantell, Founder</span></div>
+      </div>
+      <a class="quote-cta" href="case-studies/daily-skincare.html">View full case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="quote-mini">
+      <div class="quote-top">
+        <img class="quote-logo invert" src="assets/client-logos/movrs.png" alt="MOVRS">
+        <span class="quote-pill">Strategic Planning</span>
+      </div>
+      <p>An invaluable sounding board through rapid growth. A constant source of guidance, mentorship and connections at every step along the way.</p>
+      <div class="quote-foot">
+        <img class="quote-avatar" src="assets/headshots/dorian-pieracci.webp" alt="">
+        <div class="quote-meta"><span class="quote-company">MOVRS</span><span class="quote-person">Dorian Pieracci, Co-Founder</span></div>
+      </div>
+    </div>
+    <div class="quote-mini">
+      <div class="quote-top">
+        <img class="quote-logo invert" src="assets/client-logos/talk-all-sport.png" alt="Talk All Sport">
+        <span class="quote-pill">Operating Rhythm</span>
+      </div>
+      <p>A trusted mentor of the highest calibre. Smart solutions to some of our biggest challenges, and a sounding board that consistently contributes valuable advice.</p>
+      <div class="quote-foot">
+        <img class="quote-avatar" src="assets/headshots/charlie-wilkes.svg" alt="">
+        <div class="quote-meta"><span class="quote-company">Talk All Sport</span><span class="quote-person">Charlie Wilkes, Co-Founder</span></div>
+      </div>
+    </div>
+    <div class="quote-mini">
+      <div class="quote-top">
+        <span class="quote-company" style="letter-spacing:0.08em">Fulwell / Uninterrupted</span>
+        <span class="quote-pill">Capital Connections</span>
+      </div>
+      <p>One of those rare minds who can sit with a problem for five minutes and already see the whole map: what’s broken, what matters, and how to fix it.</p>
+      <div class="quote-foot">
+        <img class="quote-avatar" src="assets/headshots/jimmy-spencer.svg" alt="">
+        <div class="quote-meta"><span class="quote-company">Fulwell Entertainment</span><span class="quote-person">Jimmy Spencer, SVP Talent Partnerships</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="help" id="help">
+  <div class="help-header reveal">
+    <p class="section-eyebrow">How we help</p>
+    <h2 class="section-title">Three ways to move the business forward</h2>
+    <p class="section-subtitle">Simple, practical support for founders who need a clear plan, a steady operating cadence, and the right capital conversations.</p>
+    <div class="rule"></div>
+  </div>
+  <div class="help-grid stagger">
+    <article class="help-card reveal reveal-scale" id="strategic-planning">
+      <span class="help-watermark" aria-hidden="true">01</span>
+      <div class="help-icon" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><rect x="6" y="6" width="28" height="28" rx="1"/><path d="M12 26l6-8 5 5 5-10"/><circle cx="28" cy="13" r="1.5" fill="currentColor" stroke="none"/></svg>
+      </div>
+      <p class="help-num">01</p>
+      <h3>Strategic Planning</h3>
+      <p>Translate ambition into a clear roadmap and a financial model you can run the business against, with a health check on the foundations first.</p>
+      <a class="text-link" href="case-studies/rec-gen.html">See planning in practice <svg width="14" height="14" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+    </article>
+    <article class="help-card reveal reveal-scale" id="operating-rhythm">
+      <span class="help-watermark" aria-hidden="true">02</span>
+      <div class="help-icon" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="12"/><path d="M20 12v8l5 3"/><path d="M8 20h4M28 20h4M20 8v4M20 28v4"/></svg>
+      </div>
+      <p class="help-num">02</p>
+      <h3>Operating Rhythm</h3>
+      <p>Embed structure, reporting and accountability so strategy becomes a living system across finance, metrics and the team.</p>
+      <a class="text-link" href="case-studies/aventuur.html">See rhythm in practice <svg width="14" height="14" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+    </article>
+    <article class="help-card reveal reveal-scale" id="capital-connections">
+      <span class="help-watermark" aria-hidden="true">03</span>
+      <div class="help-icon" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><path d="M12 28c0-6 4-10 8-10s8 4 8 10"/><circle cx="20" cy="14" r="4"/><path d="M8 20h4M28 20h4"/><path d="M10 12l3 3M30 12l-3 3"/></svg>
+      </div>
+      <p class="help-num">03</p>
+      <h3>Capital Connections</h3>
+      <p>Prepare the story, position the opportunity and open introductions across debt, equity or acquisitions when the timing is right.</p>
+      <a class="text-link" href="case-studies/future-golf.html">See capital in practice <svg width="14" height="14" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+    </article>
+  </div>
+</section>
+
+<section class="journey" id="journey">
+  <div class="journey-header reveal">
+    <p class="section-eyebrow">Enquiries</p>
+    <h2 class="section-title">What happens when you reach out</h2>
+    <p class="section-subtitle">A simple path from first message to the right type of work. Most founders start in one pillar and move across the three as the business needs change.</p>
+    <div class="rule"></div>
+  </div>
+  <div class="journey-steps stagger" id="journeySteps">
+    <div class="journey-progress" id="journeyProgress" aria-hidden="true"></div>
+    <div class="journey-step reveal">
+      <div class="num">01</div>
+      <h3>Request a call</h3>
+      <p>Share who you are, the stage of the business, and what feels stuck: roadmap, operating cadence, capital, or a mix. A short note is enough.</p>
+    </div>
+    <div class="journey-step reveal">
+      <div class="num">02</div>
+      <h3>Fit conversation</h3>
+      <p>Matt meets you directly. The call tests mutual fit, sector relevance, and whether Longevity Partners is the right partner for this chapter.</p>
+    </div>
+    <div class="journey-step reveal">
+      <div class="num">03</div>
+      <h3>Choose the entry point</h3>
+      <p>Most work starts in one of three places: Strategic Planning, Operating Rhythm, or Capital Connections. Open a founder story above to see how each looks in practice.</p>
+    </div>
+    <div class="journey-step reveal">
+      <div class="num">04</div>
+      <h3>Build and expand</h3>
+      <p>Engagements often deepen over time: a plan becomes a rhythm; a rhythm opens capital and introductions. You stay close to Matt, not a rotating team.</p>
+    </div>
+  </div>
+  <div class="journey-cta-row reveal">
+    <a href="#contact" class="btn btn-primary">Request a Call <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p>Not sure which pillar fits? Say so in your note. The first call is for clarity, not a sales pitch.</p>
+  </div>
+</section>
+
+<section class="about grain" id="about">
+  <div class="about-grid">
+    <div class="about-photo-wrap reveal reveal-left">
+      <div class="about-photo">
+        <img src="assets/from-matt-email/photos/Matt%20Photo.JPG" alt="Matt Croasdaile">
+        <div class="frame-line"></div>
+      </div>
+    </div>
+    <div class="about-copy reveal reveal-right">
+      <p class="section-eyebrow">About</p>
+      <h2 class="section-title">Matt Croasdaile</h2>
+      <p class="section-subtitle">Founder and Partner, Longevity Partners</p>
+      <div class="rule" style="margin-bottom:24px"></div>
+      <p class="about-bio">Matt works directly with founders across fitness, wellness and sport. Support comes from a private advisory network rather than a fixed core team, so the relationship stays close and practical.</p>
+      <ul class="about-creds">
+        <li><span>Operator</span>Former CFO, Aje and R.M. Williams</li>
+        <li><span>Investor</span>Decade-plus at Macquarie Group</li>
+        <li><span>Athlete</span>Former captain, Australian Gridiron Team</li>
+        <li><span>Model</span>Private network, not a large firm</li>
+      </ul>
+      <a href="#contact" class="btn btn-primary">Request a Call <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="sectors" id="sectors">
+  <div class="sectors-header reveal">
+    <p class="section-eyebrow">Focus</p>
+    <h2 class="section-title">Where we spend our time</h2>
+    <p class="section-subtitle">Deep pattern recognition across three verticals that sit at the centre of how people train, recover and compete.</p>
+    <div class="rule"></div>
+  </div>
+  <div class="sectors-grid stagger">
+    <article class="sector-card reveal reveal-scale">
+      <img src="assets/case-study-photos/stacked-farm.jpg" alt="Stacked Farm">
+      <div class="sector-body">
+        <h3>Wellness</h3>
+        <ul>
+          <li>Fitness and physical movement</li>
+          <li>Recovery, spas and springs</li>
+          <li>Sleep, mindfulness and mental wellbeing</li>
+          <li>Nutrition and supplementation</li>
+        </ul>
+      </div>
+    </article>
+    <article class="sector-card reveal">
+      <img src="assets/case-study-photos/rec-gen.jpg" alt="REC GEN">
+      <div class="sector-body">
+        <h3>Lifestyle</h3>
+        <ul>
+          <li>Apparel and footwear</li>
+          <li>Preventative and personalised health</li>
+          <li>Personal care and beauty</li>
+          <li>Wellness tourism and real estate</li>
+        </ul>
+      </div>
+    </article>
+    <article class="sector-card reveal">
+      <img src="assets/case-study-photos/future-golf.jpg" alt="Future Golf">
+      <div class="sector-body">
+        <h3>Sport</h3>
+        <ul>
+          <li>Youth and recreational sports</li>
+          <li>Athlete performance and health</li>
+          <li>Team operations and infrastructure</li>
+          <li>Media and fan engagement</li>
+        </ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="insights grain" id="newsletter">
+  <div class="insights-layout">
+    <div class="insights-copy reveal reveal-left">
+      <p class="section-eyebrow">Newsletter</p>
+      <h2 class="section-title">The Longevity Newsletter</h2>
+      <p class="section-subtitle">An operator-style field map of where health markets are heating up, and where Matt’s proprietary research is spending time.</p>
+      <div class="rule" style="margin-bottom:22px"></div>
+      <p class="insights-lede">Each edition digs into one sub-segment across fitness, wellness and sport: what operators are seeing, where capital is moving, and which category edges look investable versus merely fashionable.</p>
+      <ul class="insights-points">
+        <li>Axes track core market segments shaped by Global Wellness Institute sectors plus 2025–26 operator signals (GLP-1 adjacency, hybrid fitness, longevity diagnostics).</li>
+        <li>Cream area = illustrative market potential. Green area = research focus covered in the newsletter.</li>
+        <li>Written for founders, operators and investors who want the first few paragraphs to do real work.</li>
+      </ul>
+      <div class="insights-legend" aria-hidden="true">
+        <span class="leg-market"><i></i> Market potential</span>
+        <span class="leg-focus"><i></i> Research focus</span>
+      </div>
+      <form class="insights-form" id="insightsForm" action="mailto:mcroasdaile@longevitypartners.com.au?subject=Longevity%20Newsletter%20sign%20up" method="post" enctype="text/plain">
+        <input type="email" name="email" required placeholder="you@company.com" aria-label="Email for The Longevity Newsletter">
+        <button type="submit" class="btn btn-dark">Newsletter Sign Up</button>
+      </form>
+      <p class="insights-note">Invite-first for now. Sign up and we will add you when the next sector edition goes out.</p>
+    </div>
+    <div class="insights-visual reveal reveal-right">
+      <div class="radar-frame" id="insightsRadar" role="img" aria-label="Radar chart comparing market potential and research focus across twelve wellness and sport segments"></div>
+      <p class="insights-caption">Share of category heat Matt is tracking (green) against illustrative market potential (cream). Example framing for the newsletter — not a scored ranking of companies.</p>
+      <p class="insights-source">Axes informed by GWI wellness sectors · McKinsey / PwC 2025–26 trend signals</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact grain" id="contact">
+  <p class="section-eyebrow reveal">Contact</p>
+  <h2 class="section-title reveal">Start a conversation</h2>
+  <p class="section-subtitle reveal">Tell us briefly who you are and what you need: a clearer plan, a steadier operating rhythm, capital conversations, or help choosing where to start. We will reply to set up a call.</p>
+  <a href="mailto:mcroasdaile@longevitypartners.com.au?subject=Request%20a%20Call%20-%20Longevity%20Partners" class="btn btn-primary reveal">Request a Call <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <p class="contact-note reveal">Email: mcroasdaile@longevitypartners.com.au · Phone: +61 427 359 333</p>
+</section>
+
+<footer class="footer">
+  <div class="footer-copy">&copy; 2026 Longevity Partners. All rights reserved.</div>
+  <div class="footer-links">
+    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="mailto:mcroasdaile@longevitypartners.com.au">Email</a>
+    <a href="#contact">Contact</a>
+  </div>
+</footer>
+
+<script>
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const nav = document.getElementById('nav');
+const navToggle = document.getElementById('navToggle');
+const navLinks = document.getElementById('navLinks');
+navToggle.addEventListener('click', () => {
+  const open = navLinks.classList.toggle('open');
+  navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+});
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  navLinks.classList.remove('open');
+  navToggle.setAttribute('aria-expanded', 'false');
+}));
+function updateNavGlass() {
+  if (!nav) return;
+  nav.classList.toggle('is-scrolled', window.scrollY > 24);
+}
+window.addEventListener('scroll', updateNavGlass, { passive: true });
+updateNavGlass();
+
+function easeOutCubic(t) {
+  return 1 - Math.pow(1 - t, 3);
+}
+
+/* Radar: market potential vs research focus across wellness / sport segments */
+const RADAR_SEGMENTS = [
+  { label: 'Hybrid fitness', market: 0.78, focus: 0.88 },
+  { label: 'Boutique strength', market: 0.84, focus: 0.82 },
+  { label: 'Recovery & spas', market: 0.72, focus: 0.58 },
+  { label: 'Nutrition', market: 0.76, focus: 0.70 },
+  { label: 'Metabolic / GLP-1', market: 0.94, focus: 0.90 },
+  { label: 'Longevity diagnostics', market: 0.88, focus: 0.76 },
+  { label: 'Wearables & coaching', market: 0.80, focus: 0.72 },
+  { label: 'Mental & sleep', market: 0.86, focus: 0.52 },
+  { label: 'Personal care', market: 0.68, focus: 0.48 },
+  { label: 'Wellness tourism', market: 0.82, focus: 0.44 },
+  { label: 'Sport performance', market: 0.74, focus: 0.78 },
+  { label: 'Workplace wellness', market: 0.42, focus: 0.30 }
+];
+
+function radarPoint(cx, cy, radius, index, total, value) {
+  const angle = (Math.PI * 2 * index) / total - Math.PI / 2;
+  const r = radius * Math.max(0, Math.min(1, value));
+  return [cx + Math.cos(angle) * r, cy + Math.sin(angle) * r];
+}
+
+function radarPolygon(cx, cy, radius, values) {
+  return values.map((v, i) => radarPoint(cx, cy, radius, i, values.length, v).join(',')).join(' ');
+}
+
+function buildRadarSvg(mode) {
+  const isHero = mode === 'hero';
+  const size = isHero ? 420 : 560;
+  const cx = size / 2;
+  const cy = size / 2;
+  const maxR = isHero ? 150 : 168;
+  const n = RADAR_SEGMENTS.length;
+  const market = RADAR_SEGMENTS.map((s) => s.market);
+  const focus = RADAR_SEGMENTS.map((s) => s.focus);
+  const creamId = isHero ? 'heroRadarCream' : 'insightsRadarCream';
+  const greenId = isHero ? 'heroRadarGreen' : 'insightsRadarGreen';
+  const rings = [0.2, 0.4, 0.6, 0.8, 1];
+
+  let axes = '';
+  for (let i = 0; i < n; i += 1) {
+    const [x, y] = radarPoint(cx, cy, maxR, i, n, 1);
+    axes += `<line class="radar-axis" x1="${cx}" y1="${cy}" x2="${x.toFixed(2)}" y2="${y.toFixed(2)}"/>`;
+  }
+
+  const ringMarkup = rings.map((t) =>
+    `<circle class="radar-ring" cx="${cx}" cy="${cy}" r="${(maxR * t).toFixed(2)}"/>`
+  ).join('');
+
+  let scaleLabels = '';
+  if (!isHero) {
+    scaleLabels = rings.map((t) =>
+      `<text class="radar-scale" x="${(cx + 4).toFixed(1)}" y="${(cy - maxR * t + 3).toFixed(1)}">${t.toFixed(1)}</text>`
+    ).join('');
+  }
+
+  let labels = '';
+  if (!isHero) {
+    labels = RADAR_SEGMENTS.map((seg, i) => {
+      const [x, y] = radarPoint(cx, cy, maxR + 36, i, n, 1);
+      const anchor = x < cx - 8 ? 'end' : x > cx + 8 ? 'start' : 'middle';
+      const dy = y < cy - 10 ? '-0.2em' : y > cy + 10 ? '0.9em' : '0.35em';
+      return `<text class="radar-label" x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="${anchor}" dy="${dy}">${seg.label}</text>`;
+    }).join('');
+  }
+
+  let dots = '';
+  market.forEach((v, i) => {
+    const [x, y] = radarPoint(cx, cy, maxR, i, n, v);
+    dots += `<circle class="${isHero ? 'radar-dot' : 'radar-dot-market'}" cx="${x.toFixed(2)}" cy="${y.toFixed(2)}" r="${isHero ? 2.2 : 3}"/>`;
+  });
+  focus.forEach((v, i) => {
+    const [x, y] = radarPoint(cx, cy, maxR, i, n, v);
+    dots += `<circle class="${isHero ? 'radar-dot' : 'radar-dot-focus'}" cx="${x.toFixed(2)}" cy="${y.toFixed(2)}" r="${isHero ? 2 : 2.6}"/>`;
+  });
+
+  return `<svg viewBox="0 0 ${size} ${size}" xmlns="http://www.w3.org/2000/svg" aria-hidden="${isHero ? 'true' : 'false'}">
+    <defs>
+      <radialGradient id="${creamId}" cx="50%" cy="50%" r="65%">
+        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="${isHero ? 0.55 : 0.95}"/>
+        <stop offset="55%" stop-color="#FFFCEB" stop-opacity="${isHero ? 0.35 : 0.75}"/>
+        <stop offset="100%" stop-color="#EAF3EE" stop-opacity="${isHero ? 0.08 : 0.25}"/>
+      </radialGradient>
+      <radialGradient id="${greenId}" cx="50%" cy="42%" r="70%">
+        <stop offset="0%" stop-color="#0A7152" stop-opacity="${isHero ? 0.35 : 0.45}"/>
+        <stop offset="60%" stop-color="#09513A" stop-opacity="${isHero ? 0.18 : 0.28}"/>
+        <stop offset="100%" stop-color="#09513A" stop-opacity="0.04"/>
+      </radialGradient>
+    </defs>
+    ${ringMarkup}
+    ${axes}
+    <polygon class="radar-market" points="${radarPolygon(cx, cy, maxR, market)}"/>
+    <polygon class="radar-focus" points="${radarPolygon(cx, cy, maxR, focus)}"/>
+    ${dots}
+    ${scaleLabels}
+    ${labels}
+  </svg>`;
+}
+
+function mountRadars() {
+  const heroMount = document.getElementById('heroRadar');
+  const insightsMount = document.getElementById('insightsRadar');
+  if (heroMount) heroMount.innerHTML = buildRadarSvg('hero');
+  if (insightsMount) insightsMount.innerHTML = buildRadarSvg('full');
+}
+mountRadars();
+
+const insightsForm = document.getElementById('insightsForm');
+if (insightsForm) {
+  insightsForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const email = (insightsForm.querySelector('input[type="email"]') || {}).value || '';
+    const subject = encodeURIComponent('Longevity Newsletter sign up');
+    const body = encodeURIComponent(`Please add me to The Longevity Newsletter.\n\nEmail: ${email}`);
+    window.location.href = `mailto:mcroasdaile@longevitypartners.com.au?subject=${subject}&body=${body}`;
+  });
+}
+
+function formatStat(value, suffix) {
+  const s = suffix ? `<span class="suffix">${suffix}</span>` : '';
+  return `${value}${s}`;
+}
+
+function animateCount(el) {
+  const card = el.closest('.outcome-stat');
+  if (el.dataset.counted === '1' || reduceMotion) {
+    el.innerHTML = formatStat(el.dataset.count || '0', el.dataset.suffix || '');
+    return;
+  }
+  el.dataset.counted = '1';
+  if (card) card.classList.add('is-counting');
+  const target = parseFloat(el.dataset.count || '0');
+  const suffix = el.dataset.suffix || '';
+  const duration = 1400;
+  const start = performance.now();
+  function frame(now) {
+    const p = Math.min(1, (now - start) / duration);
+    const value = Math.round(target * easeOutCubic(p));
+    el.innerHTML = formatStat(value, suffix);
+    if (p < 1) {
+      requestAnimationFrame(frame);
+    } else if (card) {
+      setTimeout(() => card.classList.remove('is-counting'), 400);
+    }
+  }
+  requestAnimationFrame(frame);
+}
+
+function unlockReveal(el) {
+  el.classList.add('visible');
+  el.querySelectorAll('.num[data-count]').forEach(animateCount);
+  if (el.classList.contains('num') && el.dataset.count) animateCount(el);
+}
+
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (!entry.isIntersecting) return;
+    unlockReveal(entry.target);
+    revealObserver.unobserve(entry.target);
+  });
+}, { threshold: 0.08, rootMargin: '0px 0px -4% 0px' });
+
+document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+
+function unlockInViewReveals() {
+  document.querySelectorAll('.reveal:not(.visible)').forEach((el) => {
+    const rect = el.getBoundingClientRect();
+    const inView = rect.top < window.innerHeight * 0.9 && rect.bottom > 48;
+    if (inView) {
+      unlockReveal(el);
+      revealObserver.unobserve(el);
+    }
+  });
+}
+
+// Catch hash-jumps / already-visible modules, plus a scroll fallback
+requestAnimationFrame(unlockInViewReveals);
+window.addEventListener('load', unlockInViewReveals);
+let scrollTick = false;
+window.addEventListener('scroll', () => {
+  if (scrollTick) return;
+  scrollTick = true;
+  requestAnimationFrame(() => {
+    unlockInViewReveals();
+    scrollTick = false;
+  });
+}, { passive: true });
+
+const sectionObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    entry.target.classList.toggle('in-view', entry.isIntersecting);
+    entry.target.classList.toggle('section-inview', entry.isIntersecting);
+  });
+}, { threshold: 0.22 });
+
+document.querySelectorAll('section').forEach((section) => sectionObserver.observe(section));
+
+const journeySteps = Array.from(document.querySelectorAll('.journey-step'));
+const journeyProgress = document.getElementById('journeyProgress');
+const journeyStepObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) entry.target.classList.add('is-active');
+  });
+  const activeCount = journeySteps.filter((step) => step.classList.contains('is-active')).length;
+  if (journeyProgress && journeySteps.length) {
+    journeyProgress.style.width = `${(activeCount / journeySteps.length) * 100}%`;
+  }
+}, { threshold: 0.55 });
+
+journeySteps.forEach((step) => journeyStepObserver.observe(step));
+
+const helpCards = document.querySelectorAll('.help-card');
+helpCards.forEach((card, i) => {
+  if (!card.classList.contains('reveal')) card.classList.add('reveal', 'reveal-scale');
+  card.style.setProperty('--d', `${i * 100}ms`);
+});
+
+const quoteCards = document.querySelectorAll('.quote-card, .quote-mini');
+quoteCards.forEach((card, i) => {
+  if (!card.classList.contains('reveal')) card.classList.add('reveal');
+  card.style.setProperty('--d', `${(i % 4) * 80}ms`);
+  revealObserver.observe(card);
+});
+
+const hero = document.getElementById('home');
+const heroStage = document.getElementById('heroStage');
+const scrollCue = document.querySelector('.scroll-cue');
+const heroMedia = document.querySelector('.hero-media img');
+const heroContent = document.querySelector('.hero-content');
+const heroWash = document.querySelector('.hero-wash');
+const heroCurtain = document.getElementById('heroCurtain');
+
+if (heroCurtain && !heroCurtain.childElementCount) {
+  for (let i = 0; i < 24; i += 1) {
+    const slat = document.createElement('span');
+    heroCurtain.appendChild(slat);
+  }
+}
+const curtainSlats = heroCurtain ? [...heroCurtain.children] : [];
+
+if (hero && scrollCue) {
+  const cueObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      scrollCue.style.opacity = entry.isIntersecting ? '1' : '0';
+    });
+  }, { threshold: 0.55 });
+  cueObserver.observe(hero);
+}
+
+function updateHeroScroll() {
+  if (!heroStage || !hero) return;
+  const rect = heroStage.getBoundingClientRect();
+  const total = Math.max(1, heroStage.offsetHeight - window.innerHeight);
+  const scrolled = Math.min(total, Math.max(0, -rect.top));
+  const progress = reduceMotion ? 0 : scrolled / total;
+  document.documentElement.style.setProperty('--hero-progress', progress.toFixed(4));
+
+  const scale = 1 - progress * 0.08;
+  const y = progress * 36;
+  const opacity = 1 - progress * 0.35;
+  hero.style.transform = `scale(${scale})`;
+  hero.style.filter = `brightness(${1 - progress * 0.12})`;
+  if (heroContent) {
+    heroContent.style.transform = `translate3d(0, ${y * 0.55}px, 0)`;
+    heroContent.style.opacity = String(Math.max(0.15, 1 - progress * 1.15));
+  }
+  if (heroWash) heroWash.style.opacity = String(1 - progress * 0.25);
+  if (heroMedia) {
+    heroMedia.style.transform = `translate3d(0, ${progress * 48}px, 0) scale(${1.08 + progress * 0.06})`;
+  }
+  if (scrollCue) scrollCue.style.opacity = progress > 0.12 ? '0' : '1';
+
+  // Son Daven–style curtain: staggered vertical lines rise through the hero
+  curtainSlats.forEach((slat, i) => {
+    const wave = (i % 2 === 0) ? 0 : 0.04;
+    const offset = (i / Math.max(1, curtainSlats.length - 1)) * 0.28 + wave;
+    const local = Math.min(1, Math.max(0, (progress - offset) / 0.5));
+    slat.style.transform = `scaleY(${easeOutCubic(local)})`;
+  });
+}
+
+let heroTick = false;
+function onHeroScroll() {
+  if (heroTick) return;
+  heroTick = true;
+  requestAnimationFrame(() => {
+    updateHeroScroll();
+    heroTick = false;
+  });
+}
+window.addEventListener('scroll', onHeroScroll, { passive: true });
+window.addEventListener('resize', updateHeroScroll);
+updateHeroScroll();
+</script>
+</body>
+</html>
