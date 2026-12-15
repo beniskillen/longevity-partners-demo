@@ -576,7 +576,14 @@ section { padding: clamp(72px, 10vw, 120px) clamp(20px, 5vw, 80px); }
 
 /* Testimonials */
 .testimonials { background: var(--sideline); }
-.testimonials-header { max-width: 640px; margin-bottom: 48px; }
+.testimonials-header {
+  max-width: 640px;
+  margin-bottom: 48px;
+  margin-inline: auto;
+  text-align: center;
+}
+.testimonials-header .section-subtitle,
+.testimonials-header .rule { margin-inline: auto; }
 .quote-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -784,7 +791,14 @@ section { padding: clamp(72px, 10vw, 120px) clamp(20px, 5vw, 80px); }
 
 /* Journey */
 .journey { background: var(--sideline); }
-.journey-header { max-width: 640px; margin-bottom: 48px; }
+.journey-header {
+  max-width: 640px;
+  margin-bottom: 48px;
+  margin-inline: auto;
+  text-align: center;
+}
+.journey-header .section-subtitle,
+.journey-header .rule { margin-inline: auto; }
 .journey-steps {
   display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px;
   background: var(--border); border: 1px solid var(--border);
@@ -817,7 +831,14 @@ section { padding: clamp(72px, 10vw, 120px) clamp(20px, 5vw, 80px); }
 
 /* How we help */
 .help { background: var(--white); }
-.help-header { max-width: 640px; margin-bottom: 56px; }
+.help-header {
+  max-width: 640px;
+  margin-bottom: 56px;
+  margin-inline: auto;
+  text-align: center;
+}
+.help-header .section-subtitle,
+.help-header .rule { margin-inline: auto; }
 .help-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -972,7 +993,14 @@ section { padding: clamp(72px, 10vw, 120px) clamp(20px, 5vw, 80px); }
 
 /* Sectors */
 .sectors { background: var(--white); }
-.sectors-header { max-width: 600px; margin-bottom: 48px; }
+.sectors-header {
+  max-width: 600px;
+  margin-bottom: 48px;
+  margin-inline: auto;
+  text-align: center;
+}
+.sectors-header .section-subtitle,
+.sectors-header .rule { margin-inline: auto; }
 .sectors-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
